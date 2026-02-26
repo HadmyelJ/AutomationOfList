@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Interface</title>
+    <link rel="stylesheet" href="Main.CSS">
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <h1>List</h1>
+            <div class="security-tabs">
+                <div class="pill">   
+                 <li><a href="Secutiry1.HTML">Securiy 1</a></li>
+                 <li><a href="Security5.HTML">Securiy 5</a></li>
+                </div>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="toggle-container">
+                <span>day</span>
+                <label class="switch">
+                    <input type="checkbox" id="themeToggle">
+                    <span class="slider"></span>
+                </label>
+                <span>night</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="meal-container">
+        <div style="font-size: 12px; color: #888; margin-bottom: 5px;">input</div>
+        
+        <!-- 1º Meal -->
+        <div class="meal-row">
+            <div class="meal-label">1º Meal</div>
+            <div class="meal-names" id="meal-1-list">
+                <!-- Pilled names will appear here -->
+            </div>
+            <input type="text" class="meal-input" placeholder="Add name..." onkeypress="handleMealInput(event, 'meal-1-list')">
+        </div>
+
+        <!-- 2º Meal -->
+        <div class="meal-row">
+            <div class="meal-label">2º Meal</div>
+            <div class="meal-names" id="meal-2-list"></div>
+            <input type="text" class="meal-input" placeholder="Add name..." onkeypress="handleMealInput(event, 'meal-2-list')">
+        </div>
+
+        <!-- 3º Meal -->
+        <div class="meal-row">
+            <div class="meal-label">3º Meal</div>
+            <div class="meal-names" id="meal-3-list"></div>
+            <input type="text" class="meal-input" placeholder="Add name..." onkeypress="handleMealInput(event, 'meal-3-list')">
+        </div>
+    </div>
+
+    <div class="grid-section">
+        <div class="grid-header">
+            <select>
+                <option>01h</option>
+                <option>02h</option>
+                <option>03h</option>
+            </select>
+            <div class="label-box">Airlock</div>
+            <div class="label-box">Car</div>
+            <div class="save-container">
+                <button class="save-btn" onclick="alert('Saved!')">Save</button>
+            </div>
+        </div>
+
+        <!-- Data Rows -->
+        <div id="data-rows">
+            <!-- JavaScript will generate these or we can hardcode some -->
+        </div>
+    </div>
+
+        <!-- Data Rows -->
+        <div id="data-rows">
+            <!-- JavaScript will generate these -->
+        </div>
+    </div>
+
+    <script src="Main.JS"></script>
+</body>
+</html>
